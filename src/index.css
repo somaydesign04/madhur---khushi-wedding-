@@ -1,0 +1,293 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FFF3DE;
+  --color-champagne: #D2AE69;
+  --color-antique-gold: #A77B36;
+  --color-divine-blue: #496BA5;
+  --color-deep-navy: #101A35;
+  --color-royal-maroon: #641B32;
+  --color-saffron: #D98232;
+  --color-sandstone: #D9C3A0;
+
+  --font-display: "Cinzel", Georgia, serif;
+  --font-editorial: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+  --font-devanagari: "Noto Serif Devanagari", serif;
+}
+
+@layer base {
+  html {
+    background-color: #101A35;
+    color: #FFF3DE;
+    font-family: var(--font-editorial);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    margin: 0;
+  }
+}
+
+/* Luxury Metallic Gold Text & Foil Effects */
+.text-gold-foil {
+  background: linear-gradient(
+    135deg,
+    #F5E2B8 0%,
+    #D2AE69 28%,
+    #FFF4D6 50%,
+    #A77B36 76%,
+    #E6C687 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gold-embossed {
+  background: linear-gradient(
+    180deg,
+    #B68B43 0%,
+    #8A5F20 48%,
+    #C69D52 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 0 rgba(255, 248, 232, 0.7));
+}
+
+/* Textured Handmade Ivory Paper Surface */
+.bg-ivory-paper {
+  background-color: #FFF3DE;
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(210, 174, 105, 0.14), transparent 45%),
+    radial-gradient(circle at 82% 85%, rgba(167, 123, 54, 0.12), transparent 50%),
+    repeating-radial-gradient(
+      circle at 0 0,
+      rgba(167, 123, 54, 0.025) 0,
+      rgba(167, 123, 54, 0.025) 2px,
+      transparent 2px,
+      transparent 7px
+    );
+}
+
+/* Subtle Traditional Indian Damask Pattern (Ivory) */
+.bg-ivory-damask {
+  background-color: #FFF3DE;
+  background-image:
+    radial-gradient(ellipse at top, rgba(255, 251, 242, 0.9), rgba(246, 229, 198, 0.55) 65%, rgba(217, 195, 160, 0.45)),
+    url("data:image/svg+xml,%3Csvg width='88' height='88' viewBox='0 0 88 88' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23A77B36' stroke-opacity='0.11' stroke-width='0.8'%3E%3Cpath d='M44 8 C52 22 66 36 80 44 C66 52 52 66 44 80 C36 66 22 52 8 44 C22 36 36 22 44 8 Z'/%3E%3Cpath d='M44 18 C49 28 60 39 70 44 C60 49 49 60 44 70 C39 60 28 49 18 44 C28 39 39 28 44 18 Z'/%3E%3Ccircle cx='44' cy='44' r='5'/%3E%3Cpath d='M0 0 C8 8 8 20 0 28 M88 0 C80 8 80 20 88 28 M0 88 C8 80 8 68 0 60 M88 88 C80 80 80 68 88 60'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: cover, 88px 88px;
+}
+
+/* Deep Royal Maroon Damask Background */
+.bg-maroon-damask {
+  background-color: #641B32;
+  background-image:
+    radial-gradient(circle at 50% 42%, rgba(130, 38, 66, 0.55), rgba(61, 13, 29, 0.92) 72%, rgba(34, 7, 16, 0.98) 100%),
+    url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D2AE69' stroke-opacity='0.14' stroke-width='0.85'%3E%3Cpath d='M48 6 C57 22 74 39 90 48 C74 57 57 74 48 90 C39 74 22 57 6 48 C22 39 39 22 48 6 Z'/%3E%3Cpath d='M48 20 C54 31 65 42 76 48 C65 54 54 65 48 76 C42 65 31 54 20 48 C31 42 42 31 48 20 Z'/%3E%3Ccircle cx='48' cy='48' r='4.5'/%3E%3Ccircle cx='0' cy='0' r='10'/%3E%3Ccircle cx='96' cy='0' r='10'/%3E%3Ccircle cx='0' cy='96' r='10'/%3E%3Ccircle cx='96' cy='96' r='10'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: cover, 96px 96px;
+}
+
+/* Deep Celestial Navy Starlit Damask */
+.bg-navy-celestial {
+  background-color: #101A35;
+  background-image:
+    radial-gradient(ellipse at 50% 25%, rgba(73, 107, 165, 0.25), rgba(16, 26, 53, 0.94) 65%, #080E1E 100%),
+    url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D2AE69' stroke-opacity='0.09' stroke-width='0.75'%3E%3Cpath d='M48 10 C56 26 70 40 86 48 C70 56 56 70 48 86 C40 70 26 56 10 48 C26 40 40 26 48 10 Z'/%3E%3Ccircle cx='48' cy='48' r='3'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: cover, 96px 96px;
+}
+
+/* 3D Perspective & Card Fold Helpers */
+.perspective-2000 {
+  perspective: 2200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Realistic Metallic Gold Cylindrical Scroll Rod */
+.gold-rod-cylinder {
+  background: linear-gradient(
+    180deg,
+    #6B4A1B 0%,
+    #B88B40 16%,
+    #F8E5BC 36%,
+    #D2AE69 55%,
+    #8A6024 82%,
+    #4E330F 100%
+  );
+  box-shadow:
+    0 8px 18px rgba(16, 12, 8, 0.35),
+    inset 0 1px 1px rgba(255, 248, 224, 0.7);
+}
+
+/* Physical Parchment Roll Curl Shadow */
+.scroll-paper-shiva {
+  background: linear-gradient(
+    90deg,
+    #E7DCC6 0%,
+    #FFF6E5 9%,
+    #FFF3DE 50%,
+    #FFF6E5 91%,
+    #E2D4BA 100%
+  );
+  box-shadow:
+    0 24px 54px rgba(16, 26, 53, 0.22),
+    inset 0 18px 24px -16px rgba(16, 26, 53, 0.35),
+    inset 0 -18px 24px -16px rgba(16, 26, 53, 0.35);
+}
+
+.scroll-paper-parvati {
+  background: linear-gradient(
+    90deg,
+    #ECD8C4 0%,
+    #FFF7EA 9%,
+    #FFF3DE 50%,
+    #FFF7EA 91%,
+    #E7D1BC 100%
+  );
+  box-shadow:
+    0 24px 54px rgba(100, 27, 50, 0.18),
+    inset 0 18px 24px -16px rgba(100, 27, 50, 0.28),
+    inset 0 -18px 24px -16px rgba(100, 27, 50, 0.28);
+}
+
+.scroll-paper-maroon {
+  background: linear-gradient(
+    90deg,
+    #3E0F1E 0%,
+    #641B32 10%,
+    #74213B 50%,
+    #641B32 90%,
+    #3B0E1C 100%
+  );
+  box-shadow:
+    0 32px 70px rgba(32, 7, 16, 0.45),
+    inset 0 24px 32px -18px rgba(0, 0, 0, 0.55),
+    inset 0 -24px 32px -18px rgba(0, 0, 0, 0.55);
+}
+
+/* Cinematic Continuous Motion Keyframes */
+@keyframes slowCameraPush {
+  0% {
+    transform: scale(1.0) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.08) translate3d(0, -1.2%, 0);
+  }
+  100% {
+    transform: scale(1.0) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes slowCameraPull {
+  0% {
+    transform: scale(1.09) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.02) translate3d(0, 1%, 0);
+  }
+  100% {
+    transform: scale(1.09) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes waterRipple {
+  0%, 100% {
+    opacity: 0.22;
+    transform: translateX(-2%) scaleY(1);
+  }
+  50% {
+    opacity: 0.42;
+    transform: translateX(2%) scaleY(1.06);
+  }
+}
+
+@keyframes diyaFlicker {
+  0%, 100% {
+    opacity: 0.68;
+    transform: scale(1);
+  }
+  25% {
+    opacity: 0.92;
+    transform: scale(1.05);
+  }
+  50% {
+    opacity: 0.74;
+    transform: scale(0.97);
+  }
+  75% {
+    opacity: 0.96;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes cloudDrift {
+  0% {
+    transform: translateX(-6%);
+  }
+  50% {
+    transform: translateX(6%);
+  }
+  100% {
+    transform: translateX(-6%);
+  }
+}
+
+.animate-camera-push {
+  animation: slowCameraPush 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-camera-pull {
+  animation: slowCameraPull 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-water-ripple {
+  animation: waterRipple 7s ease-in-out infinite;
+}
+
+.animate-diya-flicker {
+  animation: diyaFlicker 3.6s ease-in-out infinite;
+}
+
+.animate-cloud-drift {
+  animation: cloudDrift 22s ease-in-out infinite;
+}
+
+/* Custom Scrollbar for Luxury Feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #101A35;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #A77B36, #D2AE69);
+  border-radius: 3px;
+}
+
+/* Reduced Motion Compliance */
+@media (prefers-reduced-motion: reduce) {
+  .animate-camera-push,
+  .animate-camera-pull,
+  .animate-water-ripple,
+  .animate-diya-flicker,
+  .animate-cloud-drift {
+    animation: none !important;
+  }
+}
