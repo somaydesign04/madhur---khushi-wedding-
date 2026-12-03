@@ -5,7 +5,7 @@ import { CornerOrnament, LotusDivider } from './OrnamentalFrame';
 import { CinematicParticles } from './CinematicParticles';
 
 const SOMAY_LOGO_SRC =
-  '/assets/aistudio/E3278B19-CD7C-4B82-BA26-3D26FD201614_7431e932.PNG';
+  './assets/aistudio/E3278B19-CD7C-4B82-BA26-3D26FD201614_7431e932.PNG';
 
 /**
  * PAGE 12 – VENUE, FINAL BLESSINGS & SOMAYDESIGN FOOTER

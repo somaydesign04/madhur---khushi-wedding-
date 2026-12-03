@@ -166,7 +166,7 @@ const VENUE_MAPS_URL = buildMapsUrl(VENUE_FULL_ADDRESS);
 export const weddingConfig: WeddingConfig = {
   intro: {
     videoSrc:
-      '/assets/aistudio/From_Klickpin.com-_Beautiful_growth_mindset_ideas_for_daily_inspiration_with_charm_and_practical_value_for_daily_inspir-pin-id-827817975301020510sss_2bf13b6f.mp4',
+      './assets/aistudio/From_Klickpin.com-_Beautiful_growth_mindset_ideas_for_daily_inspiration_with_charm_and_practical_value_for_daily_inspir-pin-id-827817975301020510sss_2bf13b6f.mp4',
     invocationSanskrit: '॥ श्री गणेशाय नमः ॥',
     welcomeLead: 'Together with their families',
     groomFirstName: 'MADHUR',
@@ -278,21 +278,21 @@ export const weddingConfig: WeddingConfig = {
     closingBlessing: 'WITH LOVE & BLESSINGS',
   },
   assets: {
-    ganeshaEmblem: '/src/assets/images/ganesha_emblem_gold_1795374881371.jpg',
-    welcomePalace: '/src/assets/images/divine_welcome_palace_1795374881163.jpg',
-    shivaHand: '/src/assets/images/shiva_hand_left_entry_3d_1795686253134.jpg',
-    parvatiHand: '/src/assets/images/parvati_hand_right_entry_3d_1795689496793.jpg',
-    storyMandap: '/src/assets/images/wedding_story_mandap_1795374882233.jpg',
-    yourPresencePalace: '/src/assets/images/your_presence_palace_1795374882540.jpg',
-    finalPalaceNight: '/src/assets/images/func_reception_palace_1795374894290.jpg',
-    ganeshPujan: '/src/assets/images/func_ganesh_pujan_1795374882339.jpg',
-    mehendi: '/src/assets/images/func_mehendi_1795374882543.jpg',
-    haldiMela: '/src/assets/images/func_haldi_mela_1795374880847.jpg',
-    sangeetNight: '/src/assets/images/func_sangeet_night_1795374882897.jpg',
-    weddingChapter: '/src/assets/images/func_wedding_chapter_1795374881738.jpg',
-    receptionPalace: '/src/assets/images/func_reception_palace_1795374894290.jpg',
-    shivaParvatiKailash: '/src/assets/images/shiva_parvati_kailash_1795783215611.jpg',
-    kailashIvoryBackdrop: '/src/assets/images/kailash_ivory_backdrop_1795783216797.jpg',
+    ganeshaEmblem: './src/assets/images/ganesha_emblem_gold_1795374881371.jpg',
+    welcomePalace: './src/assets/images/divine_welcome_palace_1795374881163.jpg',
+    shivaHand: './src/assets/images/shiva_hand_left_entry_3d_1795686253134.jpg',
+    parvatiHand: './src/assets/images/parvati_hand_right_entry_3d_1795689496793.jpg',
+    storyMandap: './src/assets/images/wedding_story_mandap_1795374882233.jpg',
+    yourPresencePalace: './src/assets/images/your_presence_palace_1795374882540.jpg',
+    finalPalaceNight: './src/assets/images/func_reception_palace_1795374894290.jpg',
+    ganeshPujan: './src/assets/images/func_ganesh_pujan_1795374882339.jpg',
+    mehendi: './src/assets/images/func_mehendi_1795374882543.jpg',
+    haldiMela: './src/assets/images/func_haldi_mela_1795374880847.jpg',
+    sangeetNight: './src/assets/images/func_sangeet_night_1795374882897.jpg',
+    weddingChapter: './src/assets/images/func_wedding_chapter_1795374881738.jpg',
+    receptionPalace: './src/assets/images/func_reception_palace_1795374894290.jpg',
+    shivaParvatiKailash: './src/assets/images/shiva_parvati_kailash_1795783215611.jpg',
+    kailashIvoryBackdrop: './src/assets/images/kailash_ivory_backdrop_1795783216797.jpg',
   },
   functions: [
     {
@@ -310,7 +310,7 @@ export const weddingConfig: WeddingConfig = {
       mapsUrl: VENUE_MAPS_URL,
       description:
         'An afternoon bathed in sunlit arches, fragrant jasmine garlands, folk melodies, and intricate henna artistry.',
-      image: '/src/assets/images/func_mehendi_1795374882543.jpg',
+      image: './src/assets/images/func_mehendi_1795374882543.jpg',
       theme: 'gold',
     },
     {
@@ -328,7 +328,7 @@ export const weddingConfig: WeddingConfig = {
       mapsUrl: VENUE_MAPS_URL,
       description:
         'Invoking the sacred blessings of Lord Ganesha followed by cascading marigolds, sacred turmeric rituals, and joyful morning celebrations.',
-      image: '/src/assets/images/func_haldi_mela_1795374880847.jpg',
+      image: './src/assets/images/func_haldi_mela_1795374880847.jpg',
       theme: 'saffron',
     },
     {
@@ -346,7 +346,7 @@ export const weddingConfig: WeddingConfig = {
       mapsUrl: VENUE_MAPS_URL,
       description:
         'Sacred Vedic ceremonies sanctifying the wedding mandap and invoking celestial harmony, peace, and ancestral blessings.',
-      image: '/src/assets/images/func_ganesh_pujan_1795374882339.jpg',
+      image: './src/assets/images/func_ganesh_pujan_1795374882339.jpg',
       theme: 'gold',
     },
     {
@@ -364,7 +364,7 @@ export const weddingConfig: WeddingConfig = {
       mapsUrl: VENUE_MAPS_URL,
       description:
         'A starlit royal evening filled with glowing lanterns, grand melodies, joyful rhythms, and celebratory dances.',
-      image: '/src/assets/images/func_sangeet_night_1795374882897.jpg',
+      image: './src/assets/images/func_sangeet_night_1795374882897.jpg',
       theme: 'navy',
     },
     {
@@ -382,7 +382,7 @@ export const weddingConfig: WeddingConfig = {
       mapsUrl: VENUE_MAPS_URL,
       description:
         'A cherished family tradition celebrating warmth, blessings, and heartfelt hospitality from the maternal family.',
-      image: '/src/assets/images/divine_welcome_palace_1795374881163.jpg',
+      image: './src/assets/images/divine_welcome_palace_1795374881163.jpg',
       theme: 'gold',
     },
     {
@@ -401,7 +401,7 @@ export const weddingConfig: WeddingConfig = {
       mapsUrl: VENUE_MAPS_URL,
       description:
         'The auspicious celestial union of Madhur & Khushi beneath the sacred mandap, illuminated by brass diyas, Vedic chants, and eternal vows.',
-      image: '/src/assets/images/func_wedding_chapter_1795374881738.jpg',
+      image: './src/assets/images/func_wedding_chapter_1795374881738.jpg',
       theme: 'maroon',
     },
     {
@@ -419,7 +419,7 @@ export const weddingConfig: WeddingConfig = {
       mapsUrl: VENUE_MAPS_URL,
       description:
         'An illuminated evening of heartfelt blessings for Madhur & Khushi, accompanied by royal hospitality and a festive feast.',
-      image: '/src/assets/images/func_reception_palace_1795374894290.jpg',
+      image: './src/assets/images/func_reception_palace_1795374894290.jpg',
       theme: 'divine',
     },
   ],
@@ -434,7 +434,7 @@ export const weddingConfig: WeddingConfig = {
         title: 'The First Glance',
         caption: 'Where destiny quietly whispered the beginning of forever.',
         dateLabel: 'Memory 01',
-        imageUrl: '/assets/aistudio/WhatsApp_Image_2026-11-27_at_7.25.24_PM__1__50a65739.jpeg',
+        imageUrl: './assets/aistudio/WhatsApp_Image_2026-11-27_at_7.25.24_PM__1__50a65739.jpeg',
         objectPosition: '50% 35%',
         aspect: 'portrait',
       },
@@ -444,7 +444,7 @@ export const weddingConfig: WeddingConfig = {
         title: 'Golden Hour Serenity',
         caption: 'Soft amber light and promises shared in silence.',
         dateLabel: 'Memory 02',
-        imageUrl: '/assets/aistudio/WhatsApp_Image_2026-11-27_at_7.25.24_PM_6617bb27.jpeg',
+        imageUrl: './assets/aistudio/WhatsApp_Image_2026-11-27_at_7.25.24_PM_6617bb27.jpeg',
         objectPosition: '50% 45%',
         aspect: 'portrait',
       },
@@ -454,7 +454,7 @@ export const weddingConfig: WeddingConfig = {
         title: 'Sacred Promises',
         caption: 'Hand in hand beneath timeless palace arches.',
         dateLabel: 'Memory 03',
-        imageUrl: '/assets/aistudio/WhatsApp_Image_2026-11-27_at_7.22.29_PM__1__4086c280.jpeg',
+        imageUrl: './assets/aistudio/WhatsApp_Image_2026-11-27_at_7.22.29_PM__1__4086c280.jpeg',
         objectPosition: '58% 58%',
         aspect: 'portrait',
       },
@@ -464,7 +464,7 @@ export const weddingConfig: WeddingConfig = {
         title: 'Laughter & Light',
         caption: 'Joyful moments etched gently in champagne gold.',
         dateLabel: 'Memory 04',
-        imageUrl: '/assets/aistudio/WhatsApp_Image_2026-11-27_at_7.22.28_PM_ffd1818c.jpeg',
+        imageUrl: './assets/aistudio/WhatsApp_Image_2026-11-27_at_7.22.28_PM_ffd1818c.jpeg',
         objectPosition: '50% 42%',
         aspect: 'portrait',
       },
@@ -474,7 +474,7 @@ export const weddingConfig: WeddingConfig = {
         title: 'Royal Heritage',
         caption: 'Timeless silhouettes amidst carved sandstone corridors.',
         dateLabel: 'Memory 05',
-        imageUrl: '/assets/aistudio/WhatsApp_Image_2026-11-27_at_7.22.29_PM_dc879b0e.jpeg',
+        imageUrl: './assets/aistudio/WhatsApp_Image_2026-11-27_at_7.22.29_PM_dc879b0e.jpeg',
         objectPosition: '76% 55%',
         aspect: 'landscape',
       },
